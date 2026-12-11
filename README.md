@@ -22,7 +22,8 @@ Platform-specific implementations have been developed for PMOD and VivoQuant, wi
 | --- | --- | --- |
 | PMOD | Preliminary implementation | Public release forthcoming |
 | VivoQuant | Ongoing development and validation | Release pending |
-| ANTs / ANTsPy | Preliminary computational interoperability demonstrated | Experimental implementation | Open-format NIfTI | Experimental multilayer representation | Release pending |
+| ANTs / ANTsPy | Preliminary computational interoperability demonstrated | Experimental implementation 
+| Open-format NIfTI | Experimental multilayer representation | Release pending |
 
 ## DEVELOPMENT STATUS 
 
@@ -33,6 +34,7 @@ Comprehensive technical documentation and anatomical and quantitative validation
 ## DEVELOPER 
 
 **Ky Cagan**
+
 Stanford University  
 Department of Comparative Medicine
 
