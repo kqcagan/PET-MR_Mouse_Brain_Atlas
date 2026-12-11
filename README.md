@@ -22,7 +22,7 @@ Platform-specific implementations have been developed for PMOD and VivoQuant, wi
 | --- | --- | --- |
 | PMOD | Preliminary implementation | Public release forthcoming |
 | VivoQuant | Ongoing development and validation | Release pending |
-| ANTs | Interoperability not yet verified | Not yet available |
+| ANTs / ANTsPy | Preliminary computational interoperability demonstrated | Experimental implementation | Open-format NIfTI | Experimental multilayer representation| Release pending |
 
 ## DEVELOPMENT STATUS 
 
